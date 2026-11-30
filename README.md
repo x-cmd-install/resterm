@@ -48,12 +48,12 @@ Total: **306,309** lines of code across **1368** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 5 | 20 | 0 | 0 | 0 | 51 |
-| last60d | 2026-09-30 | 18 | 81 | 0 | 1 | 0 | 275 |
-| 90d | 2026-08-31 | 34 | 113 | 0 | 2 | 0 | 407 |
-| last180d | 2026-06-02 | 74 | 207 | 0 | 7 | 0 | 605 |
-| 360d | 2025-12-04 | 100 | 372 | 0 | 31 | 0 | 1201 |
-| last720d | 2024-12-09 | 100 | 460 | 0 | 39 | 0 | 1819 |
+| 30d | 2026-10-31 | 3 | 20 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-01 | 18 | 78 | 0 | 1 | 0 | 0 |
+| 90d | 2026-09-01 | 33 | 113 | 0 | 2 | 0 | 0 |
+| last180d | 2026-06-03 | 73 | 207 | 0 | 7 | 0 | 0 |
+| 360d | 2025-12-05 | 100 | 371 | 0 | 31 | 0 | 0 |
+| last720d | 2024-12-10 | 100 | 460 | 0 | 39 | 0 | 1819 |
 
 ## Release assets
 
@@ -72,6 +72,15 @@ Total: **306,309** lines of code across **1368** files in the top 5 languages.
 | [resterm_Windows_x86_64.exe](https://github.com/unkn0wn-root/resterm/releases/download/v1.18.2/resterm_Windows_x86_64.exe) | 65.5 MiB | `native/win/x64` |
 | [resterm_Windows_x86_64.exe.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.18.2/resterm_Windows_x86_64.exe.sha256) | 93 B | `native/win/x64` |
 
+## Distribution status
+
+Reported by **8** distros on [repology.org](https://repology.org/project/resterm). **5** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.18.2` | ✅ latest |
+| Nix unstable | `1.18.2` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for resterm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `resterm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -81,4 +90,4 @@ Install metadata for resterm lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:27:12Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:24:12Z._
