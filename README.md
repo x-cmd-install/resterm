@@ -48,12 +48,12 @@ Total: **309,054** lines of code across **1368** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 4 | 22 | 0 | 0 | 0 | 80 |
-| last60d | 2026-10-03 | 17 | 73 | 0 | 1 | 0 | 304 |
-| 90d | 2026-09-03 | 32 | 111 | 0 | 2 | 0 | 436 |
-| last180d | 2026-06-05 | 74 | 209 | 0 | 7 | 0 | 634 |
-| 360d | 2025-12-07 | 100 | 370 | 0 | 30 | 0 | 1230 |
-| last720d | 2024-12-12 | 100 | 462 | 0 | 39 | 0 | 1850 |
+| 30d | 2026-11-04 | 4 | 16 | 0 | 0 | 0 | 80 |
+| last60d | 2026-10-05 | 16 | 68 | 0 | 1 | 0 | 304 |
+| 90d | 2026-09-05 | 30 | 108 | 0 | 2 | 0 | 436 |
+| last180d | 2026-06-07 | 74 | 209 | 0 | 7 | 0 | 634 |
+| 360d | 2025-12-09 | 100 | 369 | 0 | 29 | 0 | 1230 |
+| last720d | 2024-12-14 | 100 | 462 | 0 | 39 | 0 | 1850 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for resterm lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:45:41Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:13:36Z._
