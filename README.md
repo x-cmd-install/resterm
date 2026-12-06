@@ -38,22 +38,22 @@ Total: **309,054** lines of code across **1368** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,018 · **Forks**: 61 · **Open issues**: 39 · **Contributors**: 6
+- **Stars**: 2,018 · **Forks**: 61 · **Open issues**: 40 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 239 · **Merged PRs**: 462 · **Open PRs**: 0 · **Closed issues**: 39 · **Open issues**: 0 · **Commits**: 1850
+- **Releases**: 239 · **Merged PRs**: 462 · **Open PRs**: 0 · **Closed issues**: 39 · **Open issues**: 1 · **Commits**: 1850
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 4 | 14 | 0 | 0 | 0 | 80 |
-| last60d | 2026-10-06 | 15 | 65 | 0 | 1 | 0 | 304 |
-| 90d | 2026-09-06 | 30 | 108 | 0 | 2 | 0 | 436 |
-| last180d | 2026-06-08 | 74 | 209 | 0 | 7 | 0 | 634 |
-| 360d | 2025-12-10 | 100 | 366 | 0 | 25 | 0 | 1230 |
-| last720d | 2024-12-15 | 100 | 462 | 0 | 39 | 0 | 1850 |
+| 30d | 2026-11-06 | 4 | 10 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-07 | 14 | 61 | 0 | 1 | 1 | 0 |
+| 90d | 2026-09-07 | 29 | 107 | 0 | 2 | 1 | 0 |
+| last180d | 2026-06-09 | 74 | 209 | 0 | 7 | 1 | 0 |
+| 360d | 2025-12-11 | 100 | 364 | 0 | 25 | 1 | 0 |
+| last720d | 2024-12-16 | 100 | 462 | 0 | 39 | 1 | 1850 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for resterm lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:46:35Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:27:08Z._
