@@ -38,7 +38,7 @@ Total: **309,092** lines of code across **1368** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,018 · **Forks**: 61 · **Open issues**: 40 · **Contributors**: 6
+- **Stars**: 2,019 · **Forks**: 61 · **Open issues**: 40 · **Contributors**: 6
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **309,092** lines of code across **1368** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 3 | 8 | 0 | 1 | 0 | 45 |
-| last60d | 2026-10-10 | 12 | 54 | 0 | 2 | 0 | 236 |
-| 90d | 2026-09-10 | 26 | 99 | 0 | 2 | 0 | 413 |
-| last180d | 2026-06-12 | 74 | 210 | 0 | 8 | 0 | 635 |
-| 360d | 2025-12-14 | 100 | 360 | 0 | 26 | 0 | 1174 |
-| last720d | 2024-12-19 | 100 | 463 | 0 | 40 | 0 | 1852 |
+| 30d | 2026-11-10 | 3 | 7 | 0 | 1 | 0 | 45 |
+| last60d | 2026-10-11 | 11 | 53 | 0 | 2 | 0 | 236 |
+| 90d | 2026-09-11 | 26 | 99 | 0 | 2 | 0 | 413 |
+| last180d | 2026-06-13 | 74 | 210 | 0 | 8 | 0 | 635 |
+| 360d | 2025-12-15 | 100 | 360 | 0 | 26 | 0 | 1174 |
+| last720d | 2024-12-20 | 100 | 463 | 0 | 40 | 0 | 1852 |
 
 ## Release assets
 
@@ -72,15 +72,6 @@ Total: **309,092** lines of code across **1368** files in the top 5 languages.
 | [resterm_Windows_x86_64.exe](https://github.com/unkn0wn-root/resterm/releases/download/v1.18.3/resterm_Windows_x86_64.exe) | 65.6 MiB | `native/win/x64` |
 | [resterm_Windows_x86_64.exe.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.18.3/resterm_Windows_x86_64.exe.sha256) | 93 B | `native/win/x64` |
 
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/resterm). **4** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.18.3` | ✅ latest |
-| Nix unstable | `1.18.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for resterm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `resterm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +81,4 @@ Install metadata for resterm lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:11:29Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:31:55Z._
