@@ -14,11 +14,11 @@ x install resterm
 
 ## Code insight
 
-Total: **309,801** lines of code across **1370** files in the top 5 languages.
+Total: **328,099** lines of code across **1409** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 297,028 | 5,737 | 27,873 | 1304 |
+| Go | 315,326 | 5,927 | 29,137 | 1343 |
 | Json | 7,737 | 0 | 0 | 19 |
 | TypeScript | 3,001 | 97 | 383 | 42 |
 | Yaml | 607 | 0 | 0 | 2 |
@@ -33,7 +33,7 @@ Total: **309,801** lines of code across **1370** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.18.4` (2026-12-11)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-17
 - **Assets in release**: 12
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **309,801** lines of code across **1370** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 240 · **Merged PRs**: 467 · **Open PRs**: 0 · **Closed issues**: 40 · **Open issues**: 0 · **Commits**: 1865
+- **Releases**: 240 · **Merged PRs**: 470 · **Open PRs**: 0 · **Closed issues**: 40 · **Open issues**: 0 · **Commits**: 1973
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 2 | 10 | 0 | 1 | 0 | 42 |
-| last60d | 2026-10-18 | 10 | 38 | 0 | 2 | 0 | 154 |
-| 90d | 2026-09-18 | 26 | 101 | 0 | 2 | 0 | 410 |
-| last180d | 2026-06-20 | 75 | 212 | 0 | 7 | 0 | 639 |
-| 360d | 2025-12-22 | 100 | 357 | 0 | 26 | 0 | 1157 |
-| last720d | 2024-12-27 | 100 | 467 | 0 | 40 | 0 | 1865 |
+| 30d | 2026-11-18 | 2 | 11 | 0 | 1 | 0 | 147 |
+| last60d | 2026-10-19 | 9 | 41 | 0 | 2 | 0 | 259 |
+| 90d | 2026-09-19 | 25 | 103 | 0 | 2 | 0 | 515 |
+| last180d | 2026-06-21 | 75 | 215 | 0 | 7 | 0 | 744 |
+| 360d | 2025-12-23 | 100 | 360 | 0 | 26 | 0 | 1262 |
+| last720d | 2024-12-28 | 100 | 470 | 0 | 40 | 0 | 1973 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for resterm lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:47:52Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:08:50Z._
