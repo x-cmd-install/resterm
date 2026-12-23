@@ -14,11 +14,11 @@ x install resterm
 
 ## 代码洞察
 
-合计: **335,755** 行代码（覆盖前 5 种语言、共 **1424** 个文件）。
+合计: **341,401** 行代码（覆盖前 5 种语言、共 **1429** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 322,982 | 6,038 | 29,639 | 1358 |
+| Go | 328,628 | 6,171 | 29,884 | 1363 |
 | Json | 7,737 | 0 | 0 | 19 |
 | TypeScript | 3,001 | 97 | 383 | 42 |
 | Yaml | 607 | 0 | 0 | 2 |
@@ -32,8 +32,8 @@ x install resterm
 
 ## 发布
 
-- **最新版本**: `v1.19.0` (2026-12-19)
-- **最近提交**: 2026-12-21
+- **最新版本**: `v1.20.0` (2026-12-22)
+- **最近提交**: 2026-12-22
 - **Release 含资产**: 12 个
 
 ## 流行度
@@ -42,35 +42,35 @@ x install resterm
 
 ## 累计统计
 
-- **发布数**: 241 · **已合并 PR**: 475 · **开放 PR**: 0 · **已关闭 issue**: 40 · **开放 issue**: 0 · **提交数**: 2018
+- **发布数**: 242 · **已合并 PR**: 480 · **开放 PR**: 0 · **已关闭 issue**: 40 · **开放 issue**: 0 · **提交数**: 2072
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 3 | 16 | 0 | 1 | 0 | 172 |
-| last60d | 2026-10-23 | 9 | 45 | 0 | 2 | 0 | 276 |
-| 90d | 2026-09-23 | 26 | 107 | 0 | 2 | 0 | 534 |
-| last180d | 2026-06-25 | 73 | 215 | 0 | 6 | 0 | 766 |
-| 360d | 2025-12-27 | 100 | 362 | 0 | 26 | 0 | 1248 |
-| last720d | 2025-01-01 | 100 | 475 | 0 | 40 | 0 | 2018 |
+| 30d | 2026-11-23 | 4 | 21 | 0 | 1 | 0 | 221 |
+| last60d | 2026-10-24 | 10 | 50 | 0 | 2 | 0 | 325 |
+| 90d | 2026-09-24 | 27 | 109 | 0 | 2 | 0 | 583 |
+| last180d | 2026-06-26 | 73 | 218 | 0 | 6 | 0 | 815 |
+| 360d | 2025-12-28 | 100 | 367 | 0 | 26 | 0 | 1297 |
+| last720d | 2025-01-02 | 100 | 480 | 0 | 40 | 0 | 2072 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [resterm_Darwin_arm64](https://github.com/unkn0wn-root/resterm/releases/download/v1.19.0/resterm_Darwin_arm64) | 62.6 MiB | `native/darwin/arm64` |
-| [resterm_Darwin_arm64.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.19.0/resterm_Darwin_arm64.sha256) | 87 B | `native/darwin/arm64` |
-| [resterm_Darwin_x86_64](https://github.com/unkn0wn-root/resterm/releases/download/v1.19.0/resterm_Darwin_x86_64) | 66.3 MiB | `native/darwin/x64` |
-| [resterm_Darwin_x86_64.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.19.0/resterm_Darwin_x86_64.sha256) | 88 B | `native/darwin/x64` |
-| [resterm_Linux_arm64](https://github.com/unkn0wn-root/resterm/releases/download/v1.19.0/resterm_Linux_arm64) | 60.7 MiB | `native/linux/arm64` |
-| [resterm_Linux_arm64.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.19.0/resterm_Linux_arm64.sha256) | 86 B | `native/linux/arm64` |
-| [resterm_Linux_x86_64](https://github.com/unkn0wn-root/resterm/releases/download/v1.19.0/resterm_Linux_x86_64) | 65.0 MiB | `native/linux/x64` |
-| [resterm_Linux_x86_64.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.19.0/resterm_Linux_x86_64.sha256) | 87 B | `native/linux/x64` |
-| [resterm_Windows_arm64.exe](https://github.com/unkn0wn-root/resterm/releases/download/v1.19.0/resterm_Windows_arm64.exe) | 61.3 MiB | `native/win/arm64` |
-| [resterm_Windows_arm64.exe.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.19.0/resterm_Windows_arm64.exe.sha256) | 92 B | `native/win/arm64` |
-| [resterm_Windows_x86_64.exe](https://github.com/unkn0wn-root/resterm/releases/download/v1.19.0/resterm_Windows_x86_64.exe) | 66.2 MiB | `native/win/x64` |
-| [resterm_Windows_x86_64.exe.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.19.0/resterm_Windows_x86_64.exe.sha256) | 93 B | `native/win/x64` |
+| [resterm_Darwin_arm64](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Darwin_arm64) | 62.9 MiB | `native/darwin/arm64` |
+| [resterm_Darwin_arm64.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Darwin_arm64.sha256) | 87 B | `native/darwin/arm64` |
+| [resterm_Darwin_x86_64](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Darwin_x86_64) | 66.7 MiB | `native/darwin/x64` |
+| [resterm_Darwin_x86_64.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Darwin_x86_64.sha256) | 88 B | `native/darwin/x64` |
+| [resterm_Linux_arm64](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Linux_arm64) | 60.9 MiB | `native/linux/arm64` |
+| [resterm_Linux_arm64.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Linux_arm64.sha256) | 86 B | `native/linux/arm64` |
+| [resterm_Linux_x86_64](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Linux_x86_64) | 65.3 MiB | `native/linux/x64` |
+| [resterm_Linux_x86_64.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Linux_x86_64.sha256) | 87 B | `native/linux/x64` |
+| [resterm_Windows_arm64.exe](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Windows_arm64.exe) | 61.6 MiB | `native/win/arm64` |
+| [resterm_Windows_arm64.exe.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Windows_arm64.exe.sha256) | 92 B | `native/win/arm64` |
+| [resterm_Windows_x86_64.exe](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Windows_x86_64.exe) | 66.5 MiB | `native/win/x64` |
+| [resterm_Windows_x86_64.exe.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Windows_x86_64.exe.sha256) | 93 B | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -81,4 +81,4 @@ resterm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T06:38:38Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:06:10Z._
