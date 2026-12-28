@@ -48,12 +48,12 @@ x install resterm
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 4 | 22 | 0 | 1 | 0 | 245 |
-| last60d | 2026-10-28 | 9 | 47 | 0 | 2 | 0 | 349 |
-| 90d | 2026-09-28 | 25 | 106 | 0 | 2 | 0 | 607 |
-| last180d | 2026-06-30 | 71 | 218 | 0 | 6 | 0 | 839 |
-| 360d | 2026-01-01 | 100 | 361 | 0 | 26 | 0 | 1321 |
-| last720d | 2025-01-06 | 100 | 482 | 0 | 40 | 0 | 2098 |
+| 30d | 2026-11-28 | 4 | 22 | 0 | 1 | 0 | 220 |
+| last60d | 2026-10-29 | 9 | 45 | 0 | 2 | 0 | 321 |
+| 90d | 2026-09-29 | 23 | 104 | 0 | 2 | 0 | 551 |
+| last180d | 2026-07-01 | 71 | 217 | 0 | 6 | 0 | 829 |
+| 360d | 2026-01-02 | 100 | 361 | 0 | 26 | 0 | 1305 |
+| last720d | 2025-01-07 | 100 | 482 | 0 | 40 | 0 | 2098 |
 
 ## Release 资产
 
@@ -72,6 +72,15 @@ x install resterm
 | [resterm_Windows_x86_64.exe](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Windows_x86_64.exe) | 66.5 MiB | `native/win/x64` |
 | [resterm_Windows_x86_64.exe.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Windows_x86_64.exe.sha256) | 93 B | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/resterm) 上共有 **10** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `1.20.0` | ✅ latest |
+| Nix unstable | `1.18.4` | ⚠️ outdated |
+
 ## 改进这些数据
 
 resterm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `resterm` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -81,4 +90,4 @@ resterm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T05:34:12Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T06:08:13Z._
