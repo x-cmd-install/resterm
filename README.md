@@ -14,11 +14,11 @@ x install resterm
 
 ## Code insight
 
-Total: **343,625** lines of code across **1430** files in the top 5 languages.
+Total: **345,120** lines of code across **1435** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 330,852 | 6,206 | 29,958 | 1364 |
+| Go | 332,347 | 6,233 | 30,051 | 1369 |
 | Json | 7,737 | 0 | 0 | 19 |
 | TypeScript | 3,001 | 97 | 383 | 42 |
 | Yaml | 607 | 0 | 0 | 2 |
@@ -32,53 +32,53 @@ Total: **343,625** lines of code across **1430** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.20.0` (2026-12-22)
-- **Last commit**: 2026-12-25
+- **Latest**: `v1.20.1` (2026-12-28)
+- **Last commit**: 2026-12-28
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 2,024 · **Forks**: 63 · **Open issues**: 40 · **Contributors**: 7
+- **Stars**: 2,024 · **Forks**: 64 · **Open issues**: 40 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 242 · **Merged PRs**: 482 · **Open PRs**: 0 · **Closed issues**: 40 · **Open issues**: 0 · **Commits**: 2098
+- **Releases**: 243 · **Merged PRs**: 486 · **Open PRs**: 0 · **Closed issues**: 40 · **Open issues**: 0 · **Commits**: 2116
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 4 | 22 | 0 | 1 | 0 | 220 |
-| last60d | 2026-10-29 | 9 | 45 | 0 | 2 | 0 | 321 |
-| 90d | 2026-09-29 | 23 | 104 | 0 | 2 | 0 | 551 |
-| last180d | 2026-07-01 | 71 | 217 | 0 | 6 | 0 | 829 |
-| 360d | 2026-01-02 | 100 | 361 | 0 | 26 | 0 | 1305 |
-| last720d | 2025-01-07 | 100 | 482 | 0 | 40 | 0 | 2098 |
+| 30d | 2026-11-29 | 5 | 26 | 0 | 1 | 0 | 237 |
+| last60d | 2026-10-30 | 10 | 46 | 0 | 1 | 0 | 338 |
+| 90d | 2026-09-30 | 23 | 107 | 0 | 2 | 0 | 568 |
+| last180d | 2026-07-02 | 71 | 221 | 0 | 6 | 0 | 846 |
+| 360d | 2026-01-03 | 100 | 364 | 0 | 26 | 0 | 1322 |
+| last720d | 2025-01-08 | 100 | 486 | 0 | 40 | 0 | 2116 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [resterm_Darwin_arm64](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Darwin_arm64) | 62.9 MiB | `native/darwin/arm64` |
-| [resterm_Darwin_arm64.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Darwin_arm64.sha256) | 87 B | `native/darwin/arm64` |
-| [resterm_Darwin_x86_64](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Darwin_x86_64) | 66.7 MiB | `native/darwin/x64` |
-| [resterm_Darwin_x86_64.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Darwin_x86_64.sha256) | 88 B | `native/darwin/x64` |
-| [resterm_Linux_arm64](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Linux_arm64) | 60.9 MiB | `native/linux/arm64` |
-| [resterm_Linux_arm64.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Linux_arm64.sha256) | 86 B | `native/linux/arm64` |
-| [resterm_Linux_x86_64](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Linux_x86_64) | 65.3 MiB | `native/linux/x64` |
-| [resterm_Linux_x86_64.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Linux_x86_64.sha256) | 87 B | `native/linux/x64` |
-| [resterm_Windows_arm64.exe](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Windows_arm64.exe) | 61.6 MiB | `native/win/arm64` |
-| [resterm_Windows_arm64.exe.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Windows_arm64.exe.sha256) | 92 B | `native/win/arm64` |
-| [resterm_Windows_x86_64.exe](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Windows_x86_64.exe) | 66.5 MiB | `native/win/x64` |
-| [resterm_Windows_x86_64.exe.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.0/resterm_Windows_x86_64.exe.sha256) | 93 B | `native/win/x64` |
+| [resterm_Darwin_arm64](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Darwin_arm64) | 62.9 MiB | `native/darwin/arm64` |
+| [resterm_Darwin_arm64.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Darwin_arm64.sha256) | 87 B | `native/darwin/arm64` |
+| [resterm_Darwin_x86_64](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Darwin_x86_64) | 66.7 MiB | `native/darwin/x64` |
+| [resterm_Darwin_x86_64.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Darwin_x86_64.sha256) | 88 B | `native/darwin/x64` |
+| [resterm_Linux_arm64](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Linux_arm64) | 61.1 MiB | `native/linux/arm64` |
+| [resterm_Linux_arm64.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Linux_arm64.sha256) | 86 B | `native/linux/arm64` |
+| [resterm_Linux_x86_64](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Linux_x86_64) | 65.4 MiB | `native/linux/x64` |
+| [resterm_Linux_x86_64.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Linux_x86_64.sha256) | 87 B | `native/linux/x64` |
+| [resterm_Windows_arm64.exe](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Windows_arm64.exe) | 61.6 MiB | `native/win/arm64` |
+| [resterm_Windows_arm64.exe.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Windows_arm64.exe.sha256) | 92 B | `native/win/arm64` |
+| [resterm_Windows_x86_64.exe](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Windows_x86_64.exe) | 66.5 MiB | `native/win/x64` |
+| [resterm_Windows_x86_64.exe.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Windows_x86_64.exe.sha256) | 93 B | `native/win/x64` |
 
 ## Distribution status
 
-Reported by **10** distros on [repology.org](https://repology.org/project/resterm). **4** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+Reported by **10** distros on [repology.org](https://repology.org/project/resterm). **3** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Homebrew | `1.20.0` | ✅ latest |
+| Homebrew | `1.20.1` | ✅ latest |
 | Nix unstable | `1.18.4` | ⚠️ outdated |
 
 ## Improve this data
@@ -90,4 +90,4 @@ Install metadata for resterm lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:08:13Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:04:50Z._
