@@ -14,11 +14,11 @@ x install resterm
 
 ## Code insight
 
-Total: **345,967** lines of code across **1437** files in the top 5 languages.
+Total: **349,906** lines of code across **1451** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 333,194 | 6,258 | 30,086 | 1371 |
+| Go | 337,133 | 6,311 | 30,338 | 1385 |
 | Json | 7,737 | 0 | 0 | 19 |
 | TypeScript | 3,001 | 97 | 383 | 42 |
 | Yaml | 607 | 0 | 0 | 2 |
@@ -33,27 +33,27 @@ Total: **345,967** lines of code across **1437** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.20.1` (2026-12-28)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 2,024 · **Forks**: 64 · **Open issues**: 40 · **Contributors**: 7
+- **Stars**: 2,026 · **Forks**: 64 · **Open issues**: 40 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 243 · **Merged PRs**: 488 · **Open PRs**: 0 · **Closed issues**: 40 · **Open issues**: 0 · **Commits**: 2122
+- **Releases**: 243 · **Merged PRs**: 489 · **Open PRs**: 0 · **Closed issues**: 40 · **Open issues**: 0 · **Commits**: 2172
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 5 | 27 | 0 | 1 | 0 | 242 |
-| last60d | 2026-10-31 | 8 | 48 | 0 | 1 | 0 | 343 |
-| 90d | 2026-10-01 | 23 | 106 | 0 | 2 | 0 | 573 |
-| last180d | 2026-07-03 | 71 | 222 | 0 | 6 | 0 | 851 |
-| 360d | 2026-01-04 | 100 | 366 | 0 | 26 | 0 | 1327 |
-| last720d | 2025-01-09 | 100 | 488 | 0 | 40 | 0 | 2122 |
+| 30d | 2026-12-01 | 5 | 28 | 0 | 1 | 0 | 291 |
+| last60d | 2026-11-01 | 8 | 49 | 0 | 1 | 0 | 392 |
+| 90d | 2026-10-02 | 22 | 102 | 0 | 2 | 0 | 622 |
+| last180d | 2026-07-04 | 70 | 223 | 0 | 6 | 0 | 900 |
+| 360d | 2026-01-05 | 100 | 367 | 0 | 26 | 0 | 1376 |
+| last720d | 2025-01-10 | 100 | 489 | 0 | 40 | 0 | 2172 |
 
 ## Release assets
 
@@ -72,15 +72,6 @@ Total: **345,967** lines of code across **1437** files in the top 5 languages.
 | [resterm_Windows_x86_64.exe](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Windows_x86_64.exe) | 66.5 MiB | `native/win/x64` |
 | [resterm_Windows_x86_64.exe.sha256](https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Windows_x86_64.exe.sha256) | 93 B | `native/win/x64` |
 
-## Distribution status
-
-Reported by **10** distros on [repology.org](https://repology.org/project/resterm). **3** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.20.1` | ✅ latest |
-| Nix unstable | `1.18.4` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for resterm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `resterm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +81,4 @@ Install metadata for resterm lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:08:45Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:05:58Z._
