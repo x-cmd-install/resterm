@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 65972466,
       "digest": "sha256:bfbf7db8205c9969572d09cd869385aa80da1e118b610996c05303882c659d09",
-      "download_count": 14,
+      "download_count": 18,
       "created_at": "2026-12-28T22:58:20Z",
       "updated_at": "2026-12-28T22:58:47Z",
       "browser_download_url": "https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Darwin_arm64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 87,
       "digest": "sha256:0cb2b62641f6382093e6d7448da5a79e5b9d8fdf0f42fb5c54b14cde1877a0cd",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-28T22:58:20Z",
       "updated_at": "2026-12-28T22:58:20Z",
       "browser_download_url": "https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Darwin_arm64.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 69954592,
       "digest": "sha256:bba103ebbd1aaf5e5de818927c4d2b20df4365035f50f095307567879acb9b60",
-      "download_count": 6,
+      "download_count": 10,
       "created_at": "2026-12-28T22:58:20Z",
       "updated_at": "2026-12-28T22:58:33Z",
       "browser_download_url": "https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Darwin_x86_64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 88,
       "digest": "sha256:6fd2e4f3f25b7244e7a93acf92dc0abc96a8bb50dbb2872d9d6b85aa42a9ed6b",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-28T22:58:20Z",
       "updated_at": "2026-12-28T22:58:20Z",
       "browser_download_url": "https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Darwin_x86_64.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 64028832,
       "digest": "sha256:810c25486dfe8567ce58e191f0d7c0544b61204dff6b77f50ec9955d4dfd42bb",
-      "download_count": 11,
+      "download_count": 15,
       "created_at": "2026-12-28T22:58:20Z",
       "updated_at": "2026-12-28T22:58:45Z",
       "browser_download_url": "https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Linux_arm64"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 68550919,
       "digest": "sha256:042f859a9a0b546b8433bf683e88a2e0157ca8d4d8fecb830db38370fb560943",
-      "download_count": 74,
+      "download_count": 90,
       "created_at": "2026-12-28T22:58:20Z",
       "updated_at": "2026-12-28T22:58:50Z",
       "browser_download_url": "https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Linux_x86_64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 87,
       "digest": "sha256:d6bd4f267d2085930cfe8f8c7a9cac249712cadd14d4253752ff877fe1d4d60d",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-28T22:58:20Z",
       "updated_at": "2026-12-28T22:58:20Z",
       "browser_download_url": "https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Linux_x86_64.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 64591872,
       "digest": "sha256:f7d9ba60fd3f3662f7f1708ee4ea24996b344dda17a85692085eb127e47a7137",
-      "download_count": 10,
+      "download_count": 13,
       "created_at": "2026-12-28T22:58:20Z",
       "updated_at": "2026-12-28T22:58:23Z",
       "browser_download_url": "https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Windows_arm64.exe"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 92,
       "digest": "sha256:6dbe3bd4770bd39f5775db8ea96844f22dd28fcc6e83fa49de3fc7cef610fb22",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-12-28T22:58:20Z",
       "updated_at": "2026-12-28T22:58:20Z",
       "browser_download_url": "https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Windows_arm64.exe.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 69778944,
       "digest": "sha256:96dc27c370a3c025d6a4df8c2f8936abdb926e63e50c9206cbdc4361c4bd8bc2",
-      "download_count": 128,
+      "download_count": 158,
       "created_at": "2026-12-28T22:58:20Z",
       "updated_at": "2026-12-28T22:58:23Z",
       "browser_download_url": "https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Windows_x86_64.exe"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 93,
       "digest": "sha256:9ac3219ba488847def00e36141227bd53c68481dd67ae3540382064f6954896a",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-12-28T22:58:20Z",
       "updated_at": "2026-12-28T22:58:20Z",
       "browser_download_url": "https://github.com/unkn0wn-root/resterm/releases/download/v1.20.1/resterm_Windows_x86_64.exe.sha256"
