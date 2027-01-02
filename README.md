@@ -14,11 +14,11 @@ x install resterm
 
 ## Code insight
 
-Total: **357,011** lines of code across **1465** files in the top 5 languages.
+Total: **357,631** lines of code across **1471** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 344,238 | 6,497 | 30,753 | 1399 |
+| Go | 344,858 | 6,502 | 30,811 | 1405 |
 | Json | 7,737 | 0 | 0 | 19 |
 | TypeScript | 3,001 | 97 | 383 | 42 |
 | Yaml | 607 | 0 | 0 | 2 |
@@ -38,22 +38,22 @@ Total: **357,011** lines of code across **1465** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,026 · **Forks**: 64 · **Open issues**: 40 · **Contributors**: 7
+- **Stars**: 2,028 · **Forks**: 64 · **Open issues**: 40 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 243 · **Merged PRs**: 490 · **Open PRs**: 0 · **Closed issues**: 40 · **Open issues**: 0 · **Commits**: 2173
+- **Releases**: 243 · **Merged PRs**: 491 · **Open PRs**: 0 · **Closed issues**: 40 · **Open issues**: 0 · **Commits**: 2174
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 5 | 28 | 0 | 1 | 0 | 292 |
-| last60d | 2026-11-02 | 8 | 50 | 0 | 1 | 0 | 393 |
-| 90d | 2026-10-03 | 21 | 101 | 0 | 2 | 0 | 623 |
-| last180d | 2026-07-05 | 70 | 223 | 0 | 6 | 0 | 901 |
-| 360d | 2026-01-06 | 100 | 368 | 0 | 26 | 0 | 1377 |
-| last720d | 2025-01-11 | 100 | 490 | 0 | 40 | 0 | 2173 |
+| 30d | 2026-12-03 | 4 | 29 | 0 | 1 | 0 | 293 |
+| last60d | 2026-11-03 | 8 | 51 | 0 | 1 | 0 | 394 |
+| 90d | 2026-10-04 | 21 | 101 | 0 | 2 | 0 | 624 |
+| last180d | 2026-07-06 | 70 | 223 | 0 | 6 | 0 | 902 |
+| 360d | 2026-01-07 | 100 | 368 | 0 | 26 | 0 | 1378 |
+| last720d | 2025-01-12 | 100 | 491 | 0 | 40 | 0 | 2174 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for resterm lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:40:45Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:58:09Z._
